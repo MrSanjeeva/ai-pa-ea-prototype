@@ -1,0 +1,92 @@
+[
+  {
+    "id": "email_001",
+    "from": "ceo@company.com",
+    "to": ["priya@company.com", "alex@company.com"],
+    "subject": "Q4 Budget Review - Action Items",
+    "body": "Team,\n\nFollowing up on today's meeting. Priya, can you finalize the Q4 budget forecast and send it to Finance by Friday EOD? We need this before the board meeting.\n\nAlex, please also revise the pricing deck with the new numbers by Friday.\n\nLet's sync Monday morning to review.\n\nThanks,\nSarah",
+    "timestamp": "2024-10-15T09:30:00",
+    "thread_id": "thread_001"
+  },
+  {
+    "id": "email_002",
+    "from": "alex@company.com",
+    "to": ["ceo@company.com"],
+    "subject": "Re: Q4 Budget Review - Action Items",
+    "body": "Sarah,\n\nGot it. I'll have the pricing deck ready by Friday afternoon. Just waiting on Priya's forecast numbers to update the projections.\n\nAlex",
+    "timestamp": "2024-10-15T10:15:00",
+    "thread_id": "thread_001"
+  },
+  {
+    "id": "email_003",
+    "from": "priya@company.com",
+    "to": ["ceo@company.com", "finance@company.com"],
+    "subject": "Finance Approval Needed - Q4 Budget",
+    "body": "Sarah,\n\nI'm working on the Q4 forecast but I need Finance to approve the revised headcount assumptions first. Can someone from Finance review the attached model by Wednesday?\n\nThis is blocking my Friday deliverable.\n\nPriya",
+    "timestamp": "2024-10-15T14:00:00",
+    "thread_id": "thread_002"
+  },
+  {
+    "id": "email_004",
+    "from": "james@company.com",
+    "to": ["ceo@company.com"],
+    "subject": "Vendor Contract - Next Steps",
+    "body": "Sarah,\n\nThe legal team reviewed the vendor contract. We're good to proceed, but we need your final sign-off before October 20th to meet the deadline.\n\nCan you review the contract this week?\n\nJames",
+    "timestamp": "2024-10-16T11:00:00",
+    "thread_id": "thread_003"
+  },
+  {
+    "id": "email_005",
+    "from": "ceo@company.com",
+    "to": ["james@company.com"],
+    "subject": "Re: Vendor Contract - Next Steps",
+    "body": "James,\n\nI'll review it by Thursday. Can you send me a summary of the key terms?\n\nSarah",
+    "timestamp": "2024-10-16T13:30:00",
+    "thread_id": "thread_003"
+  },
+  {
+    "id": "email_006",
+    "from": "marketing@company.com",
+    "to": ["ceo@company.com", "alex@company.com"],
+    "subject": "Product Launch Timeline",
+    "body": "Hi team,\n\nWe're planning the Q1 product launch. Alex, can you prepare a competitive analysis by October 25th? We'll use it for the launch strategy meeting.\n\nSarah, we'll need your approval on the marketing budget by month-end.\n\nThanks,\nMaria",
+    "timestamp": "2024-10-17T09:00:00",
+    "thread_id": "thread_004"
+  },
+  {
+    "id": "email_007",
+    "from": "hr@company.com",
+    "to": ["ceo@company.com"],
+    "subject": "Urgent: Hiring Plan Review",
+    "body": "Sarah,\n\nWe need to finalize the Q1 hiring plan by October 22nd to start recruiting. Can you review the proposed headcount additions this week?\n\nThis is time-sensitive as we're already behind schedule.\n\nBest,\nLisa",
+    "timestamp": "2024-10-17T15:00:00",
+    "thread_id": "thread_005"
+  },
+  {
+    "id": "email_008",
+    "from": "alex@company.com",
+    "to": ["ceo@company.com", "priya@company.com"],
+    "subject": "Updated: Pricing Deck Status",
+    "body": "Team,\n\nI've completed the pricing deck with preliminary numbers. Once Priya sends the final forecast, I'll update and share the final version.\n\nShould be ready by Friday as planned.\n\nAlex",
+    "timestamp": "2024-10-18T10:00:00",
+    "thread_id": "thread_001"
+  },
+  {
+    "id": "email_009",
+    "from": "finance@company.com",
+    "to": ["priya@company.com", "ceo@company.com"],
+    "subject": "Re: Finance Approval Needed - Q4 Budget",
+    "body": "Priya,\n\nSorry for the delay. We've approved the headcount assumptions. You can proceed with the Q4 forecast.\n\nJohn (Finance)",
+    "timestamp": "2024-10-18T16:00:00",
+    "thread_id": "thread_002"
+  },
+  {
+    "id": "email_010",
+    "from": "ceo@company.com",
+    "to": ["ops@company.com"],
+    "subject": "Office Expansion Discussion",
+    "body": "Hi Ops team,\n\nLet's circle back on the office expansion plans next week. No rush on this, but I'd like to understand the cost implications before Q1.\n\nSarah",
+    "timestamp": "2024-10-19T11:00:00",
+    "thread_id": "thread_006"
+  }
+]

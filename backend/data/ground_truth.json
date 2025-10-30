@@ -1,0 +1,129 @@
+{
+  "expected_tasks": [
+    {
+      "source_id": "email_001",
+      "tasks": [
+        {
+          "title": "Finalize Q4 budget forecast and send to Finance",
+          "owner": "priya@company.com",
+          "due_date": "2024-10-18",
+          "confidence": 0.95
+        },
+        {
+          "title": "Revise pricing deck with new numbers",
+          "owner": "alex@company.com",
+          "due_date": "2024-10-18",
+          "confidence": 0.9
+        }
+      ]
+    },
+    {
+      "source_id": "email_003",
+      "tasks": [
+        {
+          "title": "Finance to approve revised headcount assumptions",
+          "owner": "finance@company.com",
+          "due_date": "2024-10-17",
+          "confidence": 0.85
+        }
+      ]
+    },
+    {
+      "source_id": "email_004",
+      "tasks": [
+        {
+          "title": "CEO sign-off on vendor contract",
+          "owner": "ceo@company.com",
+          "due_date": "2024-10-20",
+          "confidence": 0.9
+        }
+      ]
+    },
+    {
+      "source_id": "email_005",
+      "tasks": [
+        {
+          "title": "Review vendor contract",
+          "owner": "ceo@company.com",
+          "due_date": "2024-10-17",
+          "confidence": 0.85
+        },
+        {
+          "title": "Send summary of vendor contract key terms",
+          "owner": "james@company.com",
+          "due_date": "2024-10-17",
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "source_id": "email_006",
+      "tasks": [
+        {
+          "title": "Prepare competitive analysis",
+          "owner": "alex@company.com",
+          "due_date": "2024-10-25",
+          "confidence": 0.9
+        },
+        {
+          "title": "Approve marketing budget",
+          "owner": "ceo@company.com",
+          "due_date": "2024-10-31",
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "source_id": "email_007",
+      "tasks": [
+        {
+          "title": "Review and finalize Q1 hiring plan",
+          "owner": "ceo@company.com",
+          "due_date": "2024-10-22",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "source_id": "transcript_001",
+      "tasks": [
+        {
+          "title": "Finance to approve revised headcount assumptions",
+          "owner": "finance@company.com",
+          "due_date": "2024-10-17",
+          "confidence": 0.9
+        },
+        {
+          "title": "Deliver Q4 budget forecast",
+          "owner": "priya@company.com",
+          "due_date": "2024-10-18",
+          "confidence": 0.95
+        },
+        {
+          "title": "Update pricing deck with Priya's numbers",
+          "owner": "alex@company.com",
+          "due_date": "2024-10-18",
+          "confidence": 0.9
+        },
+        {
+          "title": "Review vendor contract",
+          "owner": "ceo@company.com",
+          "due_date": "2024-10-17",
+          "confidence": 0.85
+        }
+      ]
+    }
+  ],
+  "expected_dependencies": [
+    {
+      "task": "Update pricing deck with Priya's numbers",
+      "depends_on": "Deliver Q4 budget forecast",
+      "type": "blocker"
+    },
+    {
+      "task": "Deliver Q4 budget forecast",
+      "depends_on": "Finance to approve revised headcount assumptions",
+      "type": "blocker"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "cal_001",
+    "title": "Weekly Leadership Team Sync",
+    "attendees": ["ceo@company.com", "priya@company.com", "alex@company.com", "james@company.com"],
+    "start_time": "2024-10-15T09:00:00",
+    "end_time": "2024-10-15T10:00:00",
+    "description": "Weekly sync to review priorities and blockers. Agenda: Q4 budget status, vendor contract timeline, hiring plan."
+  },
+  {
+    "id": "cal_002",
+    "title": "Q4 Budget Deep Dive",
+    "attendees": ["ceo@company.com", "priya@company.com", "finance@company.com"],
+    "start_time": "2024-10-16T14:00:00",
+    "end_time": "2024-10-16T15:30:00",
+    "description": "Review Q4 forecast assumptions. Decision needed: approve revised headcount model."
+  },
+  {
+    "id": "cal_003",
+    "title": "Vendor Contract Review",
+    "attendees": ["ceo@company.com", "james@company.com", "legal@company.com"],
+    "start_time": "2024-10-17T10:00:00",
+    "end_time": "2024-10-17T11:00:00",
+    "description": "Final review of vendor contract terms. CEO sign-off required by Oct 20."
+  },
+  {
+    "id": "cal_004",
+    "title": "1:1 with Priya (Finance Lead)",
+    "attendees": ["ceo@company.com", "priya@company.com"],
+    "start_time": "2024-10-18T11:00:00",
+    "end_time": "2024-10-18T11:30:00",
+    "description": "Check-in on Q4 forecast progress and any blockers."
+  },
+  {
+    "id": "cal_005",
+    "title": "Product Launch Strategy Meeting",
+    "attendees": ["ceo@company.com", "alex@company.com", "marketing@company.com", "product@company.com"],
+    "start_time": "2024-10-21T15:00:00",
+    "end_time": "2024-10-21T16:30:00",
+    "description": "Review Q1 product launch plan. Need competitive analysis from Alex and marketing budget approval."
+  },
+  {
+    "id": "cal_006",
+    "title": "Board Meeting Prep",
+    "attendees": ["ceo@company.com", "priya@company.com", "alex@company.com"],
+    "start_time": "2024-10-21T09:00:00",
+    "end_time": "2024-10-21T10:00:00",
+    "description": "Finalize materials for board meeting. Need: Q4 budget forecast, pricing deck, hiring plan."
+  },
+  {
+    "id": "cal_007",
+    "title": "Hiring Plan Review",
+    "attendees": ["ceo@company.com", "hr@company.com", "finance@company.com"],
+    "start_time": "2024-10-22T13:00:00",
+    "end_time": "2024-10-22T14:00:00",
+    "description": "Review and approve Q1 hiring plan. Deadline is today to start recruiting."
+  },
+  {
+    "id": "cal_008",
+    "title": "Weekly Leadership Team Sync",
+    "attendees": ["ceo@company.com", "priya@company.com", "alex@company.com", "james@company.com"],
+    "start_time": "2024-10-22T09:00:00",
+    "end_time": "2024-10-22T10:00:00",
+    "description": "Weekly check-in on progress and priorities."
+  }
+]

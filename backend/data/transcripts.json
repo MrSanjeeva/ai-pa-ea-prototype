@@ -1,0 +1,134 @@
+[
+  {
+    "id": "transcript_001",
+    "meeting_id": "cal_001",
+    "meeting_title": "Weekly Leadership Team Sync",
+    "date": "2024-10-15T09:00:00",
+    "messages": [
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "09:05",
+        "text": "Let's start with Q4 budget. Priya, where are we on the forecast?"
+      },
+      {
+        "speaker": "Priya",
+        "timestamp": "09:06",
+        "text": "I'm working through the numbers but I'm blocked. Finance needs to approve the revised headcount assumptions before I can finalize. Can we get that by Wednesday?"
+      },
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "09:07",
+        "text": "Okay, I'll follow up with Finance today. Priya, assuming that unblocks you, can you still hit Friday for the final forecast?"
+      },
+      {
+        "speaker": "Priya",
+        "timestamp": "09:08",
+        "text": "Yes, if I get approval by Wednesday, I can deliver Friday EOD."
+      },
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "09:10",
+        "text": "Great. Alex, once Priya sends the forecast, can you update the pricing deck?"
+      },
+      {
+        "speaker": "Alex",
+        "timestamp": "09:11",
+        "text": "Absolutely. I'll have it ready by Friday as well. Just need Priya's final numbers."
+      },
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "09:15",
+        "text": "Perfect. James, what's the status on the vendor contract?"
+      },
+      {
+        "speaker": "James",
+        "timestamp": "09:16",
+        "text": "Legal finished their review. We just need your final sign-off by October 20th to stay on schedule."
+      },
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "09:17",
+        "text": "I'll review it by Thursday. Send me a summary of the key terms so I can prep."
+      }
+    ]
+  },
+  {
+    "id": "transcript_002",
+    "meeting_id": "cal_002",
+    "meeting_title": "Q4 Budget Deep Dive",
+    "date": "2024-10-16T14:00:00",
+    "messages": [
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "14:05",
+        "text": "Priya, walk us through the headcount assumptions."
+      },
+      {
+        "speaker": "Priya",
+        "timestamp": "14:07",
+        "text": "We're proposing 15 new hires in Q1, primarily in engineering and sales. That's up from the original 10."
+      },
+      {
+        "speaker": "Finance (John)",
+        "timestamp": "14:10",
+        "text": "The numbers look reasonable. We can approve this today so Priya can proceed."
+      },
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "14:12",
+        "text": "Great. Let's formally approve it. Priya, you're unblocked now."
+      }
+    ]
+  },
+  {
+    "id": "transcript_003",
+    "meeting_id": "cal_003",
+    "meeting_title": "Vendor Contract Review",
+    "date": "2024-10-17T10:00:00",
+    "messages": [
+      {
+        "speaker": "James",
+        "timestamp": "10:02",
+        "text": "Sarah, here are the key terms: 3-year commitment, $500K annually, 30-day termination clause."
+      },
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "10:05",
+        "text": "Looks good. I'll sign off by tomorrow. Legal, any final concerns?"
+      },
+      {
+        "speaker": "Legal",
+        "timestamp": "10:06",
+        "text": "None. We're ready to proceed once you sign."
+      }
+    ]
+  },
+  {
+    "id": "transcript_004",
+    "meeting_id": "cal_004",
+    "meeting_title": "1:1 with Priya",
+    "date": "2024-10-18T11:00:00",
+    "messages": [
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "11:02",
+        "text": "How's the Q4 forecast coming along?"
+      },
+      {
+        "speaker": "Priya",
+        "timestamp": "11:03",
+        "text": "Finance approved the headcount model yesterday, so I'm on track. Should have it to you by end of day Friday."
+      },
+      {
+        "speaker": "Sarah (CEO)",
+        "timestamp": "11:05",
+        "text": "Perfect. Make sure Alex gets a copy so he can finalize the pricing deck."
+      },
+      {
+        "speaker": "Priya",
+        "timestamp": "11:06",
+        "text": "Will do. I'll send it to both of you Friday afternoon."
+      }
+    ]
+  }
+]
